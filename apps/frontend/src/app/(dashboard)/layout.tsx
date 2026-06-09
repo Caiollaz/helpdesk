@@ -1,0 +1,9 @@
+import { Providers } from "@/shared/components/providers";
+
+export default function DashboardLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return <Providers>{children}</Providers>;
+}
