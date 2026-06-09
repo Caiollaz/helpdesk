@@ -1,0 +1,21 @@
+{
+  "name": "helpdesk",
+  "private": true,
+  "packageManager": "pnpm@10.33.0",
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "check": "turbo run lint typecheck",
+    "db:generate": "pnpm --filter backend db:generate",
+    "db:migrate": "pnpm --filter backend db:migrate",
+    "db:push": "pnpm --filter backend db:push",
+    "db:studio": "pnpm --filter backend db:studio"
+  },
+  "dependencies": {
+    "@biomejs/biome": "^2.4.16",
+    "biome": "^0.3.3",
+    "turbo": "^2.9.16"
+  }
+}
