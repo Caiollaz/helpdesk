@@ -81,7 +81,7 @@ export function LoginForm() {
         <Button
           type="submit"
           size="lg"
-          className="h-11 w-full rounded-lg"
+          className="h-11 w-full rounded-md"
           disabled={login.isPending}
         >
           {login.isPending ? "Entrando..." : "Entrar"}
@@ -96,7 +96,7 @@ export function LoginForm() {
         <Button
           variant="outline"
           size="lg"
-          className="h-11 w-full rounded-lg"
+          className="h-11 w-full rounded-md"
           nativeButton={false}
           render={<Link href="/cadastro">Criar conta</Link>}
         />

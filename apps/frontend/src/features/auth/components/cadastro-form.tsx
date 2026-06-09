@@ -89,7 +89,7 @@ export function CadastroForm() {
         <Button
           type="submit"
           size="lg"
-          className="h-11 w-full rounded-lg"
+          className="h-11 w-full rounded-md"
           disabled={register.isPending}
         >
           {register.isPending ? "Cadastrando..." : "Cadastrar"}
@@ -102,7 +102,7 @@ export function CadastroForm() {
         <Button
           variant="outline"
           size="lg"
-          className="h-11 w-full rounded-lg"
+          className="h-11 w-full rounded-md"
           nativeButton={false}
           render={<Link href="/login">Acessar conta</Link>}
         />

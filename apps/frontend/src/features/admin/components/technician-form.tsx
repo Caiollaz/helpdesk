@@ -90,14 +90,14 @@ export function TechnicianForm({
           <Button
             variant="secondary"
             size="lg"
-            className="h-11 rounded-lg px-5"
+            className="h-11 rounded-md px-5"
             onClick={() => router.back()}
           >
             Cancelar
           </Button>
           <Button
             size="lg"
-            className="h-11 rounded-lg px-6"
+            className="h-11 rounded-md px-6"
             onClick={handleSave}
             disabled={isPending}
           >
